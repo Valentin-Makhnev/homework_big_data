@@ -1,0 +1,22 @@
+# Build output
+out/
+test-out/
+target/
+
+# Local dependency cache used by the PowerShell scripts
+tools/
+
+# Rosetta Code research snapshots and temporary metadata
+*.raw
+*.html
+*.pom
+*-metadata.xml
+
+# IDE and OS files
+.idea/
+.vscode/
+.bsp/
+.metals/
+.bloop/
+.DS_Store
+Thumbs.db
